@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gemini-skills-auto-prompt-refiner"
-version = "0.1.0"
+version = "1.0.0"
 description = "Gemini Skills + Auto-Prompt Refiner CLI and MCP server with input guardrails, readiness scoring, clarifying questions, and structured prompt presets."
 readme = "README.md"
 license = { file = "LICENSE" }
